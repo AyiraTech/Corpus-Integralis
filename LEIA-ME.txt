@@ -1,0 +1,26 @@
+GRIMÓRIO RPG PRO — SITE INTERATIVO
+
+Arquivos: index.html, style.css, script.js.
+
+Recursos:
+- Visual clássico dark fantasy responsivo
+- Navegação, capítulos editáveis no painel, bestiário com criação de criaturas
+- Ficha de personagem imprimível / salvar em PDF
+- Rolador de dados d4, d6, d8, d10, d12, d20, d100
+- Busca básica por conteúdo
+- Tema claro/escuro
+- Backup e importação de JSON
+- Armazenamento local no navegador
+
+Como testar:
+1. Extraia o ZIP.
+2. Abra index.html.
+
+IMPORTANTE SOBRE ADMIN:
+O painel salva no localStorage do navegador usado. Ele não sincroniza com outros visitantes e não tem autenticação segura. Não coloque dados sensíveis. Para edição compartilhada online, login real e banco de dados, precisa integrar backend (ex.: Supabase/Firebase) e publicar o site.
+
+Como publicar:
+- GitHub Pages serve o site estático. Envie os três arquivos principais para um repositório público e ative Settings > Pages > Deploy from a branch > main > /root.
+- Para backend e login, GitHub Pages sozinho não basta; será necessário serviço de banco/autenticação.
+
+Os textos e criaturas são exemplos: substitua pelas regras oficiais do seu RPG.
